@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KELIO CLOUD GAMING</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:#050a16;color:white;
+ font-family:Arial,sans-serif;
+}
+header{
+ padding:25px 15px;text-align:center;
+ background:#0b1530;border-bottom:2px solid #087cff;
+}
+h1{color:#168cff;font-size:23px}
+main{max-width:650px;margin:25px auto;padding:15px}
+.panel{
+ background:#101b32;border:1px solid #1763a8;
+ border-radius:17px;padding:22px;margin-bottom:18px;
+}
+h2{color:#55aaff}
+.status{
+ color:#ffbd45;font-weight:bold;
+}
+button{
+ width:100%;padding:16px;margin-top:12px;
+ border:0;border-radius:10px;
+ background:#087cff;color:white;
+ font-weight:bold;font-size:16px;
+}
+.stop{background:#bd3048}
+.info{
+ background:#071020;padding:14px;
+ border-radius:10px;line-height:2;
+ margin-top:15px;
+}
+small{color:#91a9ce}
+footer{text-align:center;color:#7185a5;padding:25px}
+</style>
+</head>
+<body>
+
+<header>
+<h1>☁ KELIO CLOUD GAMING</h1>
+<small>YOUR CLOUD GAMING COMPUTER</small>
+</header>
+
+<main>
+<div class="panel">
+<h2>🎮 Mon PC virtuel</h2>
+
+<p>État : <span class="status" id="status">ÉTEINT</span></p>
+
+<button onclick="startPC()">▶ DÉMARRER</button>
+<button class="stop" onclick="stopPC()">■ ARRÊTER</button>
+
+<div class="info">
+GPU : NVIDIA RTX 3060 (prévu)<br>
+VRAM : 12 Go (prévu)<br>
+RAM : À configurer<br>
+Système : Windows 11 (prévu)<br>
+Serveur : Non connecté
+</div>
+</div>
+
+<div class="panel">
+<h2>⚡ Performances</h2>
+<p>Carte graphique : En attente du serveur</p>
+<p>Connexion : Non connectée</p>
+<p>Adresse IP : Non attribuée</p>
+</div>
+
+<div class="panel">
+<h2>☁ Informations</h2>
+<p>KELIO CLOUD GAMING</p>
+<small>Interface de contrôle en développement.</small>
+</div>
+</main>
+
+<footer>
+KELIO CLOUD GAMING © 2026
+</footer>
+
+<script>
+function startPC(){
+ document.getElementById("status").textContent="DEMANDE DE DÉMARRAGE";
+ alert("Interface de démonstration : aucun serveur n'est encore connecté.");
+}
+function stopPC(){
+ document.getElementById("status").textContent="ÉTEINT";
+ alert("Mode démonstration : aucun serveur n'est connecté.");
+}
+</script>
+</body>
+</html>
