@@ -1,0 +1,19 @@
+VirtualPC-VM/
+├── app/
+│   ├── src/
+│   │   ├── main/
+│   │   │   ├── java/com/virtualpcvm/
+│   │   │   │   ├── ui/
+│   │   │   │   │   ├── MainActivity.kt        # Primary AOSP layout logic & view lifecycles
+│   │   │   │   │   └── VncView.kt             # Viewport handling, touch matrices & keyboard macros
+│   │   │   │   ├── core/
+│   │   │   │   │   ├── QemuRunner.kt          # Background process builders and runtime flags
+│   │   │   │   │   └── StorageManager.kt      # SAF async tasks and scoped file migration paths
+│   │   │   │   └── model/
+│   │   │   │       └── VirtualMachine.kt      # State models mapping hardware profile states
+│   │   │   └── res/layout/                    # Minimalist frontend XML view configurations
+│   └── build.gradle                           # Android 12+ (API 31/33+) modern compilation profiles
+├── scripts/
+│   └── kill_qemu.sh                           # Emergency background runtime process clearing utilities
+└── docs/
+    └── bios_screen.png                        # Main repository presentation screenshot
